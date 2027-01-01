@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "collected_at": "2026-12-17T23:43:30+08:00",
+  "works": [
+    {
+      "douban_id": "1292052",
+      "kind": "movie",
+      "title": "肖申克的救赎",
+      "director": "弗兰克·德拉邦特",
+      "summary": "银行职员安迪入狱后与狱友瑞德结下友谊。他扩建监狱图书馆，也在漫长的服刑岁月里寻找重获自由的机会。",
+      "year": 1994,
+      "tags": [
+        "剧情",
+        "犯罪"
+      ],
+      "tag_sources": [
+        "https://search.douban.com/movie/subject_search?search_text=%E8%82%96%E7%94%B3%E5%85%8B%E7%9A%84%E6%95%91%E8%B5%8E",
+        "https://search.douban.com/movie/subject_search?search_text=%E8%82%96%E7%94%B3%E5%85%8B%E7%9A%84%E6%95%91%E8%B5%8E"
+      ],
+      "source_url": "https://movie.douban.com/subject/1292052/",
+      "source_rating": 9.7,
+      "source_rating_count": 3373846,
+      "collected_at": "2026-12-17T23:35:06+08:00",
+      "comments": [
+        {
+          "source_id": "233959689",
+          "author": "711|湯不餓",
+          "body": "策划了19年的私奔……",
+          "rating": null,
+          "published_at": "2010-03-27T21:30:29+08:00",
+          "source_url": "https://movie.douban.com/comment/233959689/"
+        },
+        {
+          "source_id": "27014356",
+          "author": "Doublebitch",
+          "body": "绝对是期待过高导致有点失望",
+          "rating": null,
+          "published_at": "2007-12-24T17:50:21+08:00",
+          "source_url": "https://movie.douban.com/comment/27014356/"
+        }
+      ]
+    },
+    {
+      "douban_id": "1889243",
+      "kind": "movie",
+      "title": "星际穿越",
+      "director": "克里斯托弗·诺兰",
+      "summary": "地球农作物接连受灾，前飞行员库珀参与寻找宜居星球的任务。他穿越虫洞去探查候选行星，留在地球的女儿墨菲则试着解开人类迁离地球的难题。",
+      "year": 2014,
+      "tags": [
+        "剧情",
+        "科幻",
+        "冒险"
+      ],
+      "tag_sources": [
+        "https://search.douban.com/movie/subject_search?search_text=%E6%98%9F%E9%99%85%E7%A9%BF%E8%B6%8A",
+        "https://search.douban.com/movie/subject_search?search_text=%E6%98%9F%E9%99%85%E7%A9%BF%E8%B6%8A",
+        "https://search.douban.com/movie/subject_search?search_text=%E6%98%9F%E9%99%85%E7%A9%BF%E8%B6%8A"
+      ],
+      "source_url": "https://movie.douban.com/subject/1889243/",
+      "source_rating": 9.4,
+      "source_rating_count": 2248553,
+      "collected_at": "2026-12-17T23:35:07+08:00",
+      "comments": [
+        {
+          "source_id": "862102275",
+          "author": "大夫唐",
+          "body": "看完没人起立鼓掌，因为全跪着。",
+          "rating": null,
+          "published_at": "2014-11-12T17:14:29+08:00",
+          "source_url": "https://movie.douban.com/comment/862102275/"
+        },
+        {
+          "source_id": "862230606",
+          "author": "芦哲峰",
+          "body": "天地玄黄，宇宙洪荒。英雄气笃，儿女情长。",
+          "rating": null,
+          "published_at": "2014-11-12T23:33:42+08:00",
+          "source_url": "https://movie.douban.com/comment/862230606/"
+        }
+      ]
+    },
+    {
+      "douban_id": "1291561",
+      "kind": "movie",
+      "title": "千与千寻",
+      "director": "宫崎骏",
+      "summary": "千寻随父母误入神灵的世界。父母变成猪后，她留在汤屋工作，和白龙等人相遇，并寻找把父母带回家的办法。",
+      "year": 2001,
+      "tags": [
+        "剧情",
+        "动画",
+        "奇幻"
+      ],
+      "tag_sources": [
+        "https://search.douban.com/movie/subject_search?search_text=%E5%8D%83%E4%B8%8E%E5%8D%83%E5%AF%BB",
+        "https://search.douban.com/movie/subject_search?search_text=%E5%8D%83%E4%B8%8E%E5%8D%83%E5%AF%BB",
+        "https://search.douban.com/movie/subject_search?search_text=%E5%8D%83%E4%B8%8E%E5%8D%83%E5%AF%BB"
+      ],
+      "source_url": "https://movie.douban.com/subject/1291561/",
+      "source_rating": 9.4,
+      "source_rating_count": 2588642,
+      "collected_at": "2026-12-17T23:43:24+08:00",
+      "comments": [
+        {
+          "source_id": "6219240",
+          "author": "{(THOFHIO*^568",
+          "body": "不努力工作会变成猪",
+          "rating": null,
+          "published_at": "2006-10-12T16:19:42+08:00",
+          "source_url": "https://movie.douban.com/comment/6219240/"
+        },
+        {
+          "source_id": "192187165",
+          "author": "闲潭影",
+          "body": "最好的宫崎骏，最好的久石让。",
+          "rating": null,
+          "published_at": "2009-12-19T22:57:35+08:00",
+          "source_url": "https://movie.douban.com/comment/192187165/"
+        }
+      ]
+    },
+    {
+      "douban_id": "3742360",
+      "kind": "movie",
+      "title": "让子弹飞",
+      "director": "姜文",
+      "summary": "张牧之冒用县长的身份进入鹅城。原县长马邦德周旋其间，当地豪绅黄四郎一步步与这位新来的县长走向对决。",
+      "year": 2010,
+      "tags": [
+        "剧情",
+        "喜剧",
+        "动作",
+        "西部"
+      ],
+      "tag_sources": [
+        "https://search.douban.com/movie/subject_search?search_text=%E8%AE%A9%E5%AD%90%E5%BC%B9%E9%A3%9E",
+        "https://search.douban.com/movie/subject_search?search_text=%E8%AE%A9%E5%AD%90%E5%BC%B9%E9%A3%9E",
+        "https://search.douban.com/movie/subject_search?search_text=%E8%AE%A9%E5%AD%90%E5%BC%B9%E9%A3%9E",
+        "https://search.douban.com/movie/subject_search?search_text=%E8%AE%A9%E5%AD%90%E5%BC%B9%E9%A3%9E"
+      ],
+      "source_url": "https://movie.douban.com/subject/3742360/",
+      "source_rating": 9.0,
+      "source_rating_count": 1955328,
+      "collected_at": "2026-12-17T23:43:24+08:00",
+      "comments": [
+        {
+          "source_id": "567518647",
+          "author": "朝暮雪",
+          "body": "要是姜文拍完这部电影就宣布退休，他会被封神。",
+          "rating": null,
+          "published_at": "2012-08-13T11:03:47+08:00",
+          "source_url": "https://movie.douban.com/comment/567518647/"
+        },
+        {
+          "source_id": "218241251",
+          "author": "弗朗索瓦张。",
+          "body": "说姜文用力过猛的 那只能说明您受功不够 受用不起！",
+          "rating": null,
+          "published_at": "2010-12-17T02:04:49+08:00",
+          "source_url": "https://movie.douban.com/comment/218241251/"
+        }
+      ]
+    },
+    {
+      "douban_id": "26266893",
+      "kind": "movie",
+      "title": "流浪地球",
+      "director": "郭帆",
+      "summary": "为了避开太阳演化带来的灾难，人类试图让地球离开原来的轨道。地球经过木星时遭遇危机，刘启等地面队员与空间站上的刘培强投入救援。",
+      "year": 2019,
+      "tags": [
+        "科幻",
+        "冒险",
+        "灾难"
+      ],
+      "tag_sources": [
+        "https://search.douban.com/movie/subject_search?search_text=%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%83",
+        "https://search.douban.com/movie/subject_search?search_text=%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%83",
+        "https://search.douban.com/movie/subject_search?search_text=%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%83"
+      ],
+      "source_url": "https://movie.douban.com/subject/26266893/",
+      "source_rating": 7.9,
+      "source_rating_count": 2065026,
+      "collected_at": "2026-12-17T23:43:27+08:00",
+      "comments": [
+        {
+          "source_id": "1655625169",
+          "author": "小啊原",
+          "body": "这部电影只能证明我们的特效起步了，我们的科幻片还没有起步。",
+          "rating": null,
+          "published_at": "2019-02-05T03:44:54+08:00",
+          "source_url": "https://movie.douban.com/comment/1655625169/"
+        },
+        {
+          "source_id": "1660901949",
+          "author": "桃桃林林",
+          "body": "……最后的救援与牺牲，都有热血感。",
+          "rating": null,
+          "published_at": "2019-02-07T23:08:46+08:00",
+          "source_url": "https://movie.douban.com/comment/1660901949/"
+        }
+      ]
+    },
+    {
+      "douban_id": "2131459",
+      "kind": "movie",
+      "title": "机器人总动员",
+      "director": "安德鲁·斯坦顿",
+      "summary": "清理机器人瓦力独自留在堆满垃圾的地球，遇见前来寻找植物的伊娃。他跟随伊娃登上人类远航的飞船，意外卷入关于重返地球的决定。",
+      "year": 2008,
+      "tags": [
+        "科幻",
+        "动画",
+        "冒险"
+      ],
+      "tag_sources": [
+        "https://search.douban.com/movie/subject_search?search_text=%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%80%BB%E5%8A%A8%E5%91%98",
+        "https://search.douban.com/movie/subject_search?search_text=%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%80%BB%E5%8A%A8%E5%91%98",
+        "https://search.douban.com/movie/subject_search?search_text=%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%80%BB%E5%8A%A8%E5%91%98"
+      ],
+      "source_url": "https://movie.douban.com/subject/2131459/",
+      "source_rating": 9.3,
+      "source_rating_count": 1536029,
+      "collected_at": "2026-12-17T23:43:30+08:00",
+      "comments": [
+        {
+          "source_id": "589199503",
+          "author": "SWX",
+          "body": "这是一只安卓和苹果的故事么。。",
+          "rating": null,
+          "published_at": "2012-10-08T23:40:20+08:00",
+          "source_url": "https://movie.douban.com/comment/589199503/"
+        },
+        {
+          "source_id": "50413762",
+          "author": "徐小花",
+          "body": "把所有的好东西都给eva",
+          "rating": null,
+          "published_at": "2008-12-27T22:33:27+08:00",
+          "source_url": "https://movie.douban.com/comment/50413762/"
+        }
+      ]
+    }
+  ]
+}

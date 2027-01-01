@@ -1,0 +1,180 @@
+{
+  "collected_at": "2026-12-12T23:31:54+08:00",
+  "source": "豆瓣读书公开标签页及作品详情页",
+  "method": "按豆瓣条目编号关联图书和公开标签页，图书资料与短评取自对应版本的详情页。",
+  "work_count": 24,
+  "comment_count": 48,
+  "pages": [
+    {
+      "url": "https://book.douban.com/tag/%E5%B0%8F%E8%AF%B4?type=T",
+      "retrieved_at": "2026-12-10T23:58:39+08:00",
+      "sha256": "6e990e1588260e1993a003324e20051653e620b0e61d2456a2283bd289f5302c"
+    },
+    {
+      "url": "https://book.douban.com/tag/%E4%B8%AD%E5%9B%BD%E6%96%87%E5%AD%A6?type=T",
+      "retrieved_at": "2026-12-10T23:58:40+08:00",
+      "sha256": "f59592b3f5b558563d319537e25744a7f03650429d7f188e7ad19196cb4c7f3a"
+    },
+    {
+      "url": "https://book.douban.com/tag/%E5%A4%96%E5%9B%BD%E6%96%87%E5%AD%A6?type=T",
+      "retrieved_at": "2026-12-10T23:58:42+08:00",
+      "sha256": "83ca6e38d42d7d129b89371df5c95af0234563da7be4ec5a4b9bfdd0c02e4758"
+    },
+    {
+      "url": "https://book.douban.com/tag/%E7%BB%8F%E5%85%B8?type=T",
+      "retrieved_at": "2026-12-10T23:58:44+08:00",
+      "sha256": "38979b1c970eca4b8e18d06e558dd24dcbce2f936899dc0f9be97bd32f27f5ff"
+    },
+    {
+      "url": "https://book.douban.com/tag/%E7%A7%91%E5%B9%BB?type=T",
+      "retrieved_at": "2026-12-10T23:58:46+08:00",
+      "sha256": "c31fef3ddc3fa8d1db2c9ca17453c9ffd5b3e818767d9704aec8a796c4e67ef4"
+    },
+    {
+      "url": "https://book.douban.com/tag/%E6%8E%A8%E7%90%86?type=T",
+      "retrieved_at": "2026-12-10T23:58:49+08:00",
+      "sha256": "2f71e39c70bdaee3ce5fcb46620efa40c0aeb36a4676908228f9fcb6af961c0f"
+    },
+    {
+      "url": "https://book.douban.com/tag/%E5%8E%86%E5%8F%B2?type=T",
+      "retrieved_at": "2026-12-10T23:58:50+08:00",
+      "sha256": "09cde088218a31c6112cda775306520a618ec62eebd1f1595915ad10734835fd"
+    },
+    {
+      "url": "https://book.douban.com/tag/%E7%A4%BE%E4%BC%9A%E5%AD%A6?type=T",
+      "retrieved_at": "2026-12-10T23:58:53+08:00",
+      "sha256": "feda1fc6a3c329a34e2c6dbd58f251cfb2a2078c1e12042a55a2a6acd79dd594"
+    },
+    {
+      "url": "https://book.douban.com/tag/%E5%93%B2%E5%AD%A6?type=T",
+      "retrieved_at": "2026-12-10T23:58:54+08:00",
+      "sha256": "98c5c5bdc389bf20d1bdeef75a4165818e43ddd73c1efc1fa27cbc62a1722e6e"
+    },
+    {
+      "url": "https://book.douban.com/tag/%E6%95%A3%E6%96%87?type=T",
+      "retrieved_at": "2026-12-10T23:58:57+08:00",
+      "sha256": "b63a2d133622ea8c618fe97054d33c75d1b242ef562ccb68a0bdf1b779de78e8"
+    },
+    {
+      "url": "https://book.douban.com/subject/38370177/",
+      "retrieved_at": "2026-12-10T23:58:59+08:00",
+      "sha256": "0131dfcb8eb3cf5196df0939fbab62db8291a914104c4e79a85d45b9379e1657"
+    },
+    {
+      "url": "https://book.douban.com/subject/34432750/",
+      "retrieved_at": "2026-12-10T23:59:01+08:00",
+      "sha256": "cd3ab4574d60c593c1dc7603f5be3ae5f29de9fbc5f9a3e2e7ca81b04b9d403f"
+    },
+    {
+      "url": "https://book.douban.com/subject/35534519/",
+      "retrieved_at": "2026-12-10T23:59:03+08:00",
+      "sha256": "5dcce24fcb716d9f1b9041871176861876756fb837826ad473fb43c127df1f62"
+    },
+    {
+      "url": "https://book.douban.com/subject/36062390/",
+      "retrieved_at": "2026-12-10T23:59:05+08:00",
+      "sha256": "f9826a1a4644c43fe4d52a193881039809a50d327954c8b03398fdee7df2a410"
+    },
+    {
+      "url": "https://book.douban.com/subject/26362836/",
+      "retrieved_at": "2026-12-10T23:59:07+08:00",
+      "sha256": "9d665cfa74b8d617c56521d70d83858d6f52f82c7a8047d18d08a8fab1f9faa3"
+    },
+    {
+      "url": "https://book.douban.com/subject/26877752/",
+      "retrieved_at": "2026-12-10T23:59:09+08:00",
+      "sha256": "1cc35205ff86b6ebe55ef7de9603a852fbeb46eed8a815fe733d8e8495838804"
+    },
+    {
+      "url": "https://book.douban.com/subject/26925171/",
+      "retrieved_at": "2026-12-10T23:59:11+08:00",
+      "sha256": "ad525417686f3c16544fc93e895b6ab7b2cb3ed3aa1f206cfd637b8931ac789a"
+    },
+    {
+      "url": "https://book.douban.com/subject/38490032/",
+      "retrieved_at": "2026-12-10T23:59:13+08:00",
+      "sha256": "d85355a2e860c3de1d6a00b3f674613fe54433805d56485adcb8590e83c708e8"
+    },
+    {
+      "url": "https://book.douban.com/subject/26980487/",
+      "retrieved_at": "2026-12-10T23:59:15+08:00",
+      "sha256": "2fcfca5902bf4cb20986227b2bdd5d3dd3adf3ea48f888789d6c7672e475c4b3"
+    },
+    {
+      "url": "https://book.douban.com/subject/38461487/",
+      "retrieved_at": "2026-12-10T23:59:17+08:00",
+      "sha256": "15630b0c9d2913f4516848b139d116d8015b47f1710bfa59be372f399f97bcf0"
+    },
+    {
+      "url": "https://book.douban.com/subject/35005045/",
+      "retrieved_at": "2026-12-10T23:59:19+08:00",
+      "sha256": "0436579006f8de899bf4f12a5e591a0a33c026394447918cbe12dc54370031ee"
+    },
+    {
+      "url": "https://book.douban.com/subject/35080870/",
+      "retrieved_at": "2026-12-10T23:59:21+08:00",
+      "sha256": "c5282e03fc5f167361a886b64be7c9d97679dc1885600e348b6a33dbbb273631"
+    },
+    {
+      "url": "https://book.douban.com/subject/38552193/",
+      "retrieved_at": "2026-12-12T23:31:22+08:00",
+      "sha256": "0da9b20ec1ff945b893a660952a3ad637eb4e9a9dff547ad337f5c9771817c14"
+    },
+    {
+      "url": "https://book.douban.com/subject/3211779/",
+      "retrieved_at": "2026-12-12T23:31:25+08:00",
+      "sha256": "da7b3afdd1512d55675a81b3d52813dfda6217d8ad9658942758e49b7a0d5f0f"
+    },
+    {
+      "url": "https://book.douban.com/subject/35552619/",
+      "retrieved_at": "2026-12-12T23:31:27+08:00",
+      "sha256": "ffccf273ef851ee0e7caa42746a1578808e2da7ad930df7e5e53e2795b86d2c3"
+    },
+    {
+      "url": "https://book.douban.com/subject/1041482/",
+      "retrieved_at": "2026-12-12T23:31:30+08:00",
+      "sha256": "74cc03be84ede5f59f2dc0c8ef70e61cab0dad05a9323c179025412e8733ffe2"
+    },
+    {
+      "url": "https://book.douban.com/subject/38568894/",
+      "retrieved_at": "2026-12-12T23:31:34+08:00",
+      "sha256": "dbefd40abdef98a6fa8661a7daeb7c46b7e0239b6162ca8bd73d8d69ebc81aa3"
+    },
+    {
+      "url": "https://book.douban.com/subject/38532617/",
+      "retrieved_at": "2026-12-12T23:31:36+08:00",
+      "sha256": "2b8d3dc733188483a02ce5624c743229b8faa9632bf59efd05d8c33cd11c985e"
+    },
+    {
+      "url": "https://book.douban.com/subject/38501911/",
+      "retrieved_at": "2026-12-12T23:31:39+08:00",
+      "sha256": "046d4e71809e8ae68d44a266bca8d5b2acc0e538cce5f454bf45301c834601ea"
+    },
+    {
+      "url": "https://book.douban.com/subject/38510363/",
+      "retrieved_at": "2026-12-12T23:31:42+08:00",
+      "sha256": "48b29ee6472e73f7a64d0a1474bf5ceb131f79f54943e3cc7fcb356b35bd3555"
+    },
+    {
+      "url": "https://book.douban.com/subject/37833272/",
+      "retrieved_at": "2026-12-12T23:31:45+08:00",
+      "sha256": "ca19a74a6daf0f9f7f66a66a3704fe1c507021aa04a9660b0bc39f5b9198b3c1"
+    },
+    {
+      "url": "https://book.douban.com/subject/38590318/",
+      "retrieved_at": "2026-12-12T23:31:48+08:00",
+      "sha256": "3af47523c61027a19079c66eadb55cc69e2be20aed5faea87a21232e2bc1c760"
+    },
+    {
+      "url": "https://book.douban.com/subject/38535497/",
+      "retrieved_at": "2026-12-12T23:31:51+08:00",
+      "sha256": "5da3c4818e437c3639b024aa1f5b19b4cbb1e617ac88cc90ded04914908f004d"
+    },
+    {
+      "url": "https://book.douban.com/subject/38190206/",
+      "retrieved_at": "2026-12-12T23:31:54+08:00",
+      "sha256": "b6883c6c41581877f8d198b8af5fccfdf86e1095b23254cd35b14ef9d7c2204f"
+    }
+  ],
+  "failures": []
+}

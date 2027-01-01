@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#206249">
+  <title>新豆瓣 · 发现作品</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v='4') }}">
+  <script defer src="{{ url_for('static', filename='app.js', v='17') }}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到内容</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/works" aria-label="新豆瓣首页"><span class="brand-mark" aria-hidden="true">豆</span><span>新豆瓣</span></a>
+      <nav class="main-nav" aria-label="主要导航">
+        <a href="#/works" data-nav="works">作品</a>
+        <a href="#/ranking" data-nav="ranking">高分榜</a>
+        <a href="#/lists" data-nav="lists">豆列</a>
+        <a href="#/people" data-nav="people">用户</a>
+        <a href="#/feed" data-nav="feed">关注动态</a>
+      </nav>
+      <div id="account-nav" class="account-nav"></div>
+    </div>
+  </header>
+  <main id="main" class="main" tabindex="-1" aria-busy="true"><div class="loading" role="status">正在打开新豆瓣…</div></main>
+  <footer class="site-footer"><span>新豆瓣 · 作品与兴趣社区</span><span>豆瓣评分与站内评分分开显示</span></footer>
+  <button id="back-top" class="back-top" type="button" aria-label="回到顶部" hidden>↑ 顶部</button>
+  <div id="notifications" class="notifications" role="status" aria-live="polite" aria-atomic="true"></div>
+  <dialog id="action-dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+</body>
+</html>

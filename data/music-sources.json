@@ -1,0 +1,55 @@
+{
+  "pages": [
+    {
+      "url": "https://music.douban.com/subject/1395085/",
+      "retrieved_at": "2026-12-17T23:10:03+08:00",
+      "sha256": "0db6aed8756897fd804bcacd0aca18a6164bb55b80754a8b1c10dbe1cec1bf76"
+    },
+    {
+      "url": "https://music.douban.com/subject/1460488/",
+      "retrieved_at": "2026-12-17T23:10:59+08:00",
+      "sha256": "e2e2f83b82c537fc415244a6743b569a26fb642dfdc8dd9957dcaa1bf7a399f0"
+    },
+    {
+      "url": "https://music.douban.com/subject/1855184/",
+      "retrieved_at": "2026-12-17T23:11:02+08:00",
+      "sha256": "0f0e24d780d0dd1a36e40ef77ffabf0080aae7c4f857de451fa0c8184012ce65"
+    },
+    {
+      "url": "https://music.douban.com/subject/1759157/",
+      "retrieved_at": "2026-12-17T23:11:04+08:00",
+      "sha256": "e7dd0661b81ebb8bec5d45cd6ad4bf7d2e1e6649be632e93b9ff240e5951f336"
+    },
+    {
+      "url": "https://music.douban.com/subject/1580563/",
+      "retrieved_at": "2026-12-17T23:11:06+08:00",
+      "sha256": "5996d0fc5bf86de95426a12c920b94d06337bed2a5c6aa523f26530033f03e3e"
+    },
+    {
+      "url": "https://music.douban.com/subject/1428270/",
+      "retrieved_at": "2026-12-17T23:11:08+08:00",
+      "sha256": "972c5da40faa16e2ab3166b653059a5a5cba784e022ae9b0e073d3e23e98f5d1"
+    },
+    {
+      "url": "https://music.douban.com/subject/6039365/",
+      "retrieved_at": "2026-12-17T23:11:10+08:00",
+      "sha256": "20894f06acfb2264df4ce43a56a5dcc1d446f722810b52d5b9b0bcac728e1192"
+    },
+    {
+      "url": "https://music.douban.com/subject/3176066/",
+      "retrieved_at": "2026-12-17T23:11:13+08:00",
+      "sha256": "259a86c96b246cd665766a6fe60d73a8e59351287a392564b5855fff8fe3467a"
+    },
+    {
+      "url": "https://music.douban.com/subject/3754542/",
+      "retrieved_at": "2026-12-17T23:11:15+08:00",
+      "sha256": "3f9f014744fb3b4c2e073a227cd55ab3c6f2b9b25fafa9704e84594788ba697a"
+    }
+  ],
+  "failures": [],
+  "collected_at": "2026-12-17T23:11:15+08:00",
+  "source": "豆瓣音乐公开专辑详情页",
+  "method": "从公开详情提取专辑、表演者、流派或专辑类型、发行年份、评分和页面公开短评。5 张专辑没有简介，简述采用页面所列的专辑名、表演者、发行年份、类型和前两首曲名。",
+  "work_count": 9,
+  "comment_count": 18
+}
